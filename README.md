@@ -1,4 +1,5 @@
 #  Currently re-designing a 4 layer PCB custom STM32 control board for an exoskeleton suit (will update with photos of schematic etc once finished re-reviewing)
+# Designed and soldered a 2 layer SpO2 board:  [Demo of Finished Board](https://www.youtube.com/watch?v=K24WZkgVXxo)
 # WARG LDO Regulator
 
 A compact linear-regulator PCB designed in Altium Designer for the Waterloo Aerial Robotics Group (WARG) aerial vehicle electronics.
